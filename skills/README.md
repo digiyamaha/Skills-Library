@@ -1,8 +1,11 @@
 # اسکیل‌های آماده — برنامه‌نویسی، ساخت اپ، تولید محتوا و مهارت‌های کاری
 
-در مجموع **۵۳ اسکیل** از بهترین‌های فهرست رسمی skills.sh و مخازن رسمی
-`anthropics/skills`، `vercel-labs/agent-skills`، `vercel-labs/skills`، `mattpocock/skills`،
-`obra/superpowers`، `remotion-dev/skills` و `designed-by-ai/skills` دانلود شده‌اند.
+در مجموع **۷۹ اسکیل** از بهترین‌های فهرست رسمی skills.sh و مخازن رسمی
+`anthropics/skills`، `anthropics/knowledge-work-plugins`، `vercel-labs/agent-skills`، `vercel-labs/skills`،
+`mattpocock/skills`، `obra/superpowers`، `remotion-dev/skills`، `claude-office-skills/skills`،
+`wshobson/agents`، `streamlit/agent-skills`، `skillsaas/microsoft-excel`، `kevinaimonster/skill-hub`،
+`gaaiyun/excel-skill`، `abdiraimov-otabek/dashboard-design-skill`، `whawkinsiv/solo-founder-skills`
+و چند منبع دیگر دانلود شده‌اند.
 هر پوشه یک `SKILL.md` دارد و فایل‌های مرجع کنارش (در صورت وجود) همراه آن آمده‌اند.
 
 برای فعال کردن هر اسکیل در FreeMilk، از تب **Integrations** بخش اسکیل‌ها آن را اضافه کنید.
@@ -83,6 +86,49 @@
 | [research](research/SKILL.md) | تحقیق روی منابع اصلی و ثبت یافته‌ها (mattpocock) | mattpocock/skills |
 | [retro](retro/SKILL.md) | بازنگری و درس‌گیری از کار انجام‌شده (mattpocock) | mattpocock/skills |
 | [handoff](handoff/SKILL.md) | تحویل تمیز کار به چت یا نفر بعدی (mattpocock) | mattpocock/skills |
+
+## دسته ۵: اکسل، حسابداری، مالی و داشبورد مدیریتی
+
+### اکسل و تحلیل داده
+
+| اسکیل | کاربرد | نصب |
+| --- | --- | --- |
+| [microsoft-excel](microsoft-excel/SKILL.md) | کار کامل با Excel: فرمول، اتوماسیون، OOXML و امنیت (با ۵ مرجع) | `npx skills add skillsaas/microsoft-excel` |
+| [excel-automation](excel-automation/SKILL.md) | اتوماسیون Excel با xlwings روی نمونه‌ی باز (۱۷K نصب) | `npx skills add claude-office-skills/skills@excel-automation` |
+| [xlsx-manipulation](xlsx-manipulation/SKILL.md) | ساخت و تغییر فایل‌های xlsx با openpyxl (۷.۴K نصب) | `npx skills add claude-office-skills/skills@xlsx-manipulation` |
+| [excel-formula](excel-formula/SKILL.md) | نوشتن و درست کردن فرمول‌های پیچیده‌ی Excel | `npx skills add kevinaimonster/skill-hub@excel-formula` |
+| [excel-skill](excel-skill/SKILL.md) | ورک‌فلو کامل ساخت و ویرایش اکسل (با WORKFLOW) | `npx skills add gaaiyun/excel-skill` |
+| [data-analysis](data-analysis/SKILL.md) | تحلیل داده و گزارش‌سازی از داده‌های اکسل و CSV | `npx skills add claude-office-skills/skills@data-analysis` |
+| [chart-designer](chart-designer/SKILL.md) | طراحی نمودارها و نمودارهای حرفه‌ای برای گزارش | `npx skills add claude-office-skills/skills@chart-designer` |
+
+### حسابداری و مالی
+
+| اسکیل | کاربرد | نصب |
+| --- | --- | --- |
+| [financial-modeling](financial-modeling/SKILL.md) | ساخت مدل مالی و پیش‌بینی در Excel | `npx skills add claude-office-skills/skills@financial-modeling` |
+| [dcf-valuation](dcf-valuation/SKILL.md) | ارزش‌گذاری جریان نقدی تنزیل‌شده (DCF) | `npx skills add claude-office-skills/skills@dcf-valuation` |
+| [financial-statements](financial-statements/SKILL.md) | صورت‌های مالی: سود و زیان، ترازنامه، جریان نقد | `npx skills add anthropics/knowledge-work-plugins@financial-statements` |
+| [close-management](close-management/SKILL.md) | مدیریت بستن حساب‌ها و بستن ماهانه (Close) | `npx skills add anthropics/knowledge-work-plugins@close-management` |
+| [reconciliation](reconciliation/SKILL.md) | مغایرت‌گیری بانک و حساب‌ها | `npx skills add anthropics/knowledge-work-plugins@reconciliation` |
+| [journal-entry-prep](journal-entry-prep/SKILL.md) | آماده‌سازی و بررسی ثبت‌های حسابداری | `npx skills add anthropics/knowledge-work-plugins@journal-entry-prep` |
+| [variance-analysis](variance-analysis/SKILL.md) | تحلیل انحراف بودجه در برابر واقعی | `npx skills add anthropics/knowledge-work-plugins@variance-analysis` |
+| [audit-support](audit-support/SKILL.md) | پشتیبانی حسابرسی و مستندسازی | `npx skills add anthropics/knowledge-work-plugins@audit-support` |
+| [ifrs-accounting-standards-advisor](ifrs-accounting-standards-advisor/SKILL.md) | مشاور استانداردهای حسابداری IFRS | `npx skills add camiloespinoza/ifrs-accounting-standards-advisor` |
+| [fixed-asset-accounting](fixed-asset-accounting/SKILL.md) | حسابداری دارایی‌های ثابت و استهلاک | `npx skills add gajetoso/financeskills@fixed-asset-accounting` |
+| [invoice-automation](invoice-automation/SKILL.md) | ساخت و مدیریت فاکتورها و صورت‌حساب | `npx skills add claude-office-skills/skills@invoice-automation` |
+| [expense-tracker](expense-tracker/SKILL.md) | ثبت و پیگیری هزینه‌ها | `npx skills add claude-office-skills/skills@expense-tracker` |
+| [expense-report](expense-report/SKILL.md) | ساخت گزارش هزینه و بازپرداخت | `npx skills add claude-office-skills/skills@expense-report` |
+| [quickbooks-automation](quickbooks-automation/SKILL.md) | اتوماسیون QuickBooks | `npx skills add claude-office-skills/skills@quickbooks-automation` |
+| [finances](finances/SKILL.md) | مدیریت مالی کسب‌وکار کوچک و founder | `npx skills add whawkinsiv/solo-founder-skills@finances` |
+
+### داشبورد مدیریتی
+
+| اسکیل | کاربرد | نصب |
+| --- | --- | --- |
+| [kpi-dashboard-design](kpi-dashboard-design/SKILL.md) | طراحی داشبورد KPI در سه سطح استراتژیک، تاکتیکی و عملیاتی (۱۹.۸K نصب) | `npx skills add wshobson/agents@kpi-dashboard-design` |
+| [build-dashboard](build-dashboard/SKILL.md) | ساخت داشبورد مدیریتی از داده‌ها (۱۰.۶K نصب، Anthropic) | `npx skills add anthropics/knowledge-work-plugins@build-dashboard` |
+| [dashboard-design](dashboard-design/SKILL.md) | اصول طراحی داشبورد: چیدمان، سلسله‌مراتب و خوانایی | `npx skills add abdiraimov-otabek/dashboard-design-skill@dashboard-design` |
+| [developing-with-streamlit](developing-with-streamlit/SKILL.md) | ساخت داشبورد وب تعاملی با Streamlit | `npx skills add streamlit/agent-skills@developing-with-streamlit` |
 
 ## نکته‌ها
 
