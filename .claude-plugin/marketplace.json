@@ -1,0 +1,27 @@
+{
+  "name": "skills-library",
+  "owner": {
+    "name": "Skills Library"
+  },
+  "description": "A curated library of 53 agent skills for programming, building apps, creating content and working like a senior engineer.",
+  "plugins": [
+    {
+      "name": "skills-library",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "53 agent skills: frontend-design, react-best-practices, react-native-skills, webapp-testing, mcp-builder, code-review, tdd, systematic-debugging, design-mobile-apps, deploy-to-vercel, docx, pptx, pdf, xlsx, canvas-design, remotion video skills, grilling, planning and code review workflows.",
+      "category": "engineering",
+      "keywords": [
+        "skills",
+        "engineering",
+        "tdd",
+        "code-review",
+        "design",
+        "mobile",
+        "content",
+        "video",
+        "documents"
+      ]
+    }
+  ]
+}
